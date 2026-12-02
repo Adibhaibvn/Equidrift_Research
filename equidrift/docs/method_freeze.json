@@ -1,0 +1,24 @@
+{
+  "version": "phase2-v1.0",
+  "frozen_at_utc": "2026-11-04T10:22:06.013822+00:00",
+  "supplements_protocol": "v1.0",
+  "exposure": "Only constructed diagnostic examples, unit tests and the previously-viewed Phase 1 real-log contrast; no held-out benchmark or predictor-refit outcomes.",
+  "fingerprint": {
+    "configuration_sha256": "e48b5c3d1d21dc5db596f736c82c16f6b36ed45dd15736829b7493a4d707bca9",
+    "method_document_sha256": "20617615d079759883e7172d2becca0cdee2ce34747d9ae64cc60853bfc9d0ba",
+    "source_sha256": {
+      "src/equidrift/method/__init__.py": "d3ff788b759d5e01e6e6d79c35bf14129ea8eba2ba0531e2a4e672a35ec5fed8",
+      "src/equidrift/method/analyzer.py": "8fd5cf70aa5725a7435d4b07c0bf271927e6444ec63315a4985405b79c8c0172",
+      "src/equidrift/method/decomposition.py": "38de6c099013a0f507c5f94c7b53542c81e6a32f11a9800e657a22b46ad20d3e",
+      "src/equidrift/method/demo.py": "58628cebbcdcc38a60bb8246d2106d25f3c17652ee28b5df5e039cb52e5f2c75",
+      "src/equidrift/method/disparity.py": "16ec698e6e13c3bd1db9c3707c941accd302df80cf7658a5997c969b9623843c",
+      "src/equidrift/method/episodes.py": "3345ac40a69640eabef7a3387c57f5dff11876bcd72e681d7f2a19acdc053e8b",
+      "src/equidrift/method/ratifier.py": "8fd00f54668694f69d925b5654cc99d7779208b797d7cbfe2f462bcb660d9d98",
+      "src/equidrift/method/records.py": "84767fa2c0653802aae9d969458b8ef3ea04b9d7259c30b04ee9c0c30e231a21",
+      "src/equidrift/method/schema.py": "8a27e3e229b2f367d6f63691f78ca579e10e22744f8ff60056852f693888208c",
+      "src/equidrift/method/tests.py": "f00ad4bd77c9bffe3f60976ca5739d6e76dcd05eb7047b45daeebc6de3cf9344",
+      "src/equidrift/method/validation.py": "c375ea4da4fcadcd571d17f786f90ba0b92026eaba4dccc1e914c695a8296f5b"
+    }
+  },
+  "amendments": []
+}

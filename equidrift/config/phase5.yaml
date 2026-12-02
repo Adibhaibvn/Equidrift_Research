@@ -1,0 +1,15 @@
+version: phase5-v1.0
+seed: 20261105
+bootstrap_repeats: 1000
+block_days: [7, 28]
+recovery_cutoffs: [0.01, 0.02, 0.03]
+inner_C_grid: [0.1, 1.0, 10.0]
+inner_validation_fraction: 0.2
+common_start: '2016-07-14T00:00:00Z'
+workers: 4
+power_seeds: [202000, 202040]
+power_scenarios: [S2, S5]
+power_effects: [0.01, 0.03, 0.05, 0.07]
+power_windows: [30, 45, 60]
+power_q: [0.005, 0.05, 0.10]
+power_followup_days: 150

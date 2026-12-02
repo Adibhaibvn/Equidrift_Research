@@ -1,0 +1,31 @@
+{
+  "original_code": "none exists, confirmed by user",
+  "editable_manuscript": "not supplied",
+  "local_search": "filename and code-content searches in Desktop, Downloads, Documents; no original implementation found",
+  "documents": [
+    {
+      "original_path": "/Users/test/Desktop/7th Sem papers /nandan sir paper .pdf",
+      "snapshot": "data/source_documents/manuscript.pdf",
+      "sha256": "b7f9e32fdf85ab797aa7e59200e8f3065c3fd2fa1208dd9dcb65c3798f33fde2",
+      "bytes": 1169488
+    },
+    {
+      "original_path": "/Users/test/Downloads/JTAER_EquiDrift_Revision_Workbook.pdf",
+      "snapshot": "data/source_documents/revision_workbook.pdf",
+      "sha256": "ec9539efa904a686ff0345b0aa5a89a0c58be4f07729d5afe6bdba797007f3e3",
+      "bytes": 514754
+    },
+    {
+      "original_path": "/Users/test/Desktop/Equidrift paper /EquiDrift_JTAER_Reviewer_Assessment_2026-11-04.md",
+      "snapshot": "data/source_documents/reviewer_assessment.md",
+      "sha256": "a4aeec2b99b2983e990daaebea1a114651e39e1ede940e2046b28eccbaa84267",
+      "bytes": 32983
+    },
+    {
+      "original_path": "/Users/test/Desktop/Equidrift paper /EquiDrift_Seven_Day_Research_Execution_Plan.md",
+      "snapshot": "data/source_documents/seven_day_plan.md",
+      "sha256": "f72b8bf52bff9331f750c62ef81f1eb8ef50678e2e13e10e458b78105a879df2",
+      "bytes": 39797
+    }
+  ]
+}

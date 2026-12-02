@@ -1,0 +1,40 @@
+{
+  "phase": 3,
+  "tests_passed": 79,
+  "new_tests": 14,
+  "prior_fingerprints_verified": {
+    "1": 56,
+    "2": 49
+  },
+  "files": {
+    "config/replay.yaml": "021e676c18598b8d9e042371254fe03868d880697306055e1ca406316950d9ff",
+    "docs/phase3_replay.md": "34d32349df3b4323af45a957ab540deb85392eaa6e6c46468236adc03cb8e9f9",
+    "docs/phase3_summary.md": "70512cac35cc6fb74f36d7147742199d0eadb9da8fc3f8c9f2494459a5e0149d",
+    "docs/replay_freeze.json": "417a7571ef308be03f8af81fde0818971a0cac8c671a48bb832b72990d751045",
+    "outputs/phase3/controller_execution.csv": "ecfe2031d6047da8ed8799a6d9c6d1f7c3916b12a8193aef4b9117d52e5859e1",
+    "outputs/phase3/replay/decisions.parquet": "e3dad4a1dafd0919c7d8ef7b495ec64bdb3c317197b08b81204d859882f7d469",
+    "outputs/phase3/replay/memberships.parquet": "7a31b0a6ea27aa9478a341dad904735a13089919f3aa10b3a1bea01af50de973",
+    "outputs/phase3/replay/predictions.parquet": "e17f890b01b306daf4d0f61b3184b1e2e15227863fb8ca7e002cb96a081e108f",
+    "outputs/phase3/replay/ratifier.jsonl": "607ace2c5c057da593931c1248433a073b56c27228051efe4c094252b53d7bd5",
+    "outputs/phase3/replay/ratifier_state.json": "5c6cc78a34ec15b25955ad2efc017961be97deecff02e2f14f94504536f5dd45",
+    "outputs/phase3/replay/run.json": "8238bd90646fa32d8df1ef6303efc52572bede5c6c010f426703b47fa437f76b",
+    "outputs/phase3/replay/scored_predictions.parquet": "ce751fc248ce6bef69be57367fd3a7a4fdc91d6854aeaac714fa9548a6aee7dc",
+    "outputs/phase3/replay/snapshots.parquet": "8541089938e0e141ab949f19f94483dbae018781dbda3b56c0ecea9bb572a35d",
+    "outputs/phase3/replay/validation_predictions.parquet": "ea9e999e903dfc7d672d1a82b7d4ed2c4803242af59e459e1c6a5caa15bf20b6",
+    "outputs/phase3/tests.xml": "be7dcde6ffcf03add2cf728233fa22cd30e1d8c8e712d5a24b54d709a2aa4de7",
+    "scripts/phase3_report.py": "182039a1cfe44885c7512f7cced29b3967cdc61821676faef96f33cf790e76d5",
+    "scripts/run_phase3.py": "56adf720162c3e470c8139c247f6e85eb459378ee6f1ed8e6007f938d1fef629",
+    "scripts/run_phase3.sh": "5ead2738aaa2805cde1e418b25bb5998fa5bbf2ae7ff9487d6a5e7e8fd32bc29",
+    "src/equidrift/audit/leakage.py": "250c5a55b87b2f861875526b523a79dccd9a3b1ca4c65994a1e846d845c12ca2",
+    "src/equidrift/baselines/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/equidrift/baselines/controllers.py": "7030b26894df38b620ff4f7948880dc8932f21ed8931be4cd670d3a60f170982",
+    "src/equidrift/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/equidrift/models/predictors.py": "d2ddd63096d4484eae081520d6c6bec04c15096d08a85e67c0fe57e8a4f33ec8",
+    "src/equidrift/models/validation.py": "1d316de26d1824097663362f6d9cf6fdd8d9c90fa9278b5e6645cdd8fd9bbcd9",
+    "src/equidrift/replay/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/equidrift/replay/clock.py": "8c24de4ba82e2465c9e3c32bd6d430f10561f5369b6c4bd5b52705b61972c226",
+    "src/equidrift/replay/engine.py": "02e5743b4013a10a5968a17762c9c963f12e19884d0670d2cfc9f32908387c1b",
+    "src/equidrift/replay/windows.py": "53e861fe0f59adb626c0c74024a6960bbde0deb997667707c0318f9a4cf8c7ae",
+    "tests/test_phase3.py": "0d313d9943eb7090b7f5a28b620c300ea37eea6b9da9e6b0ad80f7e9ef20616f"
+  }
+}

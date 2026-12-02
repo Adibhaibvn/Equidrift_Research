@@ -1,0 +1,21 @@
+version: phase2-v1.0
+enabled_kpis: [outcome]
+declared_groups: [Car, HomeImprove, Unspecified, LoanTakeover, DebtRelated, Leisure, OtherRare]
+q: 0.05
+min_group_n: 30
+min_window_n: 100
+material_effect: 0.03
+csr_threshold: 0.60
+csr_instability_tolerance: 0.000001
+identity_tolerance: 0.000000000001
+cooldown_days: 30
+episode_inactivity_days: 90
+validation_min_group_n: 30
+validation_min_total_n: 100
+min_overall_brier_gain: 0.001
+max_group_brier_degradation: 0.005
+candidate_ttl_days: 7
+human_review_required: true
+multi_group_review_count: 3
+relative_disparity_floor: 0.90
+output_dir: outputs/phase2

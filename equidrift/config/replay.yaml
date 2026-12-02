@@ -1,0 +1,17 @@
+version: phase3-v1.0
+horizon_days: 60
+window_days: 45
+train_lookback_days: 120
+validation_days: 30
+step_days: 7
+scheduled_update_days: 30
+reference_mode: rolling
+model_kind: pooled
+feature_policy: assume_static_trace
+logistic_C: 1.0
+interval_alpha: 0.05
+cusum_slack: 0.02
+cusum_threshold: 10.0
+review_policy: queue
+controllers: [B0, B1, B2, B3, B4, B5, B6, B7, E]
+seed: 20261104

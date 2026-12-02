@@ -1,0 +1,20 @@
+version: phase4-v1.1
+master_seed: 20261104
+arrival_days: 420
+capture_days: 480
+rate_per_day: 87
+onset_day: 210
+return_day: 300
+effect: 0.05
+followup_days: 150
+pilot_seeds: 20
+tuning_null_seeds: [100, 120]
+tuning_drift_seeds: [200, 220]
+heldout_null_seeds: [100000, 100400]
+heldout_drift_seeds: [101000, 101100]
+q_grid: [0.0005, 0.001, 0.0025, 0.005, 0.01, 0.025, 0.05, 0.10]
+material_grid: [0.01, 0.03]
+cusum_threshold_grid: [250, 300, 350, 400, 450, 500, 550, 600, 10, 20, 35, 50, 75, 100, 150, 200]
+stream_false_alarm_budget: 0.05
+predictive_seeds_per_scenario: 20
+workers: 4

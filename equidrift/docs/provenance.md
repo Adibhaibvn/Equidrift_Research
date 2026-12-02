@@ -1,0 +1,11 @@
+**Data and implementation provenance**
+
+This implementation was created from scratch in this chat. The user confirmed that original EquiDrift analysis code does not exist. No editable manuscript source was supplied. The original PDF and review materials are preserved as byte-for-byte snapshots under `data/source_documents/`; their paths and SHA256 hashes are in `docs/input_manifest.json`.
+
+Source dataset: Boudewijn van Dongen (2017), BPI Challenge 2017, version 1, 4TU.ResearchData. DOI: https://doi.org/10.4121/uuid:5f3067df-f10b-45da-b98b-86ae4c7a310b . Official file record: https://data.4tu.nl/articles/dataset/BPI_Challenge_2017/12696884 . Retrieved 4 November 2026.
+
+The 29,658,747-byte compressed event log matches the record's MD5 `10b37a2f78e870d78406198403ff13d2`. Its independently computed SHA256 is `183c5e5189282779c811c78c33ff936351b3dd201165d612211fc220936f8249`. Keep both: MD5 checks the published file identity; SHA256 pins this research input.
+
+The official HTML/JSON-LD and DATA.xml are archived in `data/raw/`. DATA.xml gives 31,509 traces, 1,202,267 events and public access. The metadata's license points to https://doi.org/10.4121/resource:terms_of_use . That is a separate record of default dataset reuse terms; do not infer that the event log is CC0 merely because metadata or the terms document has a CC0 label. The exact referenced August 2016 general-terms PDF is archived as `dataset_general_terms.pdf`; it states attribution and noncommercial-use conditions and asks users to provide publication details. The repository's March 2023 website terms are a different document, archived separately as `terms_of_use.pdf`. The manuscript's unqualified “CC0” statement is not established by the event-log record and should be corrected or supported by additional authoritative evidence. No dataset or code has been publicly redistributed during Phase 1.
+
+The original and revised analyses share a dataset but not original executable code. Agreement is described as independently reproduced from the stated definition. Differences between fixed-horizon labels and the draft's ever-event labels are estimand changes, not proof that either underlying computation was fraudulent. Underdefined model/adaptation experiments remain unreplicated pending new implementation.

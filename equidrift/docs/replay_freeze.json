@@ -1,0 +1,7 @@
+{
+  "version": "phase3-v1.0",
+  "frozen_at_utc": "2026-11-04T14:25:22.490738+00:00",
+  "exposure": "Previously viewed real log and synthetic correctness fixtures only; no held-out benchmark or tuning.",
+  "configuration_sha256": "021e676c18598b8d9e042371254fe03868d880697306055e1ca406316950d9ff",
+  "specification_sha256": "34d32349df3b4323af45a957ab540deb85392eaa6e6c46468236adc03cb8e9f9"
+}

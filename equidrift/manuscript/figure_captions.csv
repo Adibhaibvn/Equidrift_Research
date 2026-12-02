@@ -1,0 +1,8 @@
+figure,source,caption
+Fig1_cohort_timeline,runs/primary_frozen/snapshots.parquet,Half-open arrival windows; labels are usable only after H=60 days. Training and detection cohorts may overlap; future predictions do not.
+Fig2_decomposition,decomposition_uncertainty.csv,"Intervals are descriptive, conditional on supported group overlap; missing intervals remain missing. Components do not identify institutional policy."
+Fig3_group_effects,period_group_effects.csv,Exact denominators and positives appear in the shared table; no intervention or causal policy interpretation.
+Fig4_ratifier_states,ratifier_decisions.csv; episodes_complete.json,"Schematic of the implemented rules, not evidence of completed human reviews. Rejection, uncertainty and open-episode states are preserved in complete logs."
+Fig5_heldout_simulation,../phase4/heldout_monitoring_metrics.csv,400 independent null streams; 100 per drift scenario. All displayed detector false-alarm probabilities exceed 5%. Retained recall includes misses; intervals are in Phase 4 tables.
+Fig6_future_group_performance,group_performance.csv,All model families use identical future cases; B1 schedule is fixed. Paired uncertainty and stale comparisons are saved separately. OtherRare estimates are sparse.
+FigS1_rolling_power,rolling_power_summary.csv,"40 paired independent streams per cell; H=60-day maturation. Full q sweep, Wilson intervals and paired E−B6 contrasts are in CSV outputs."

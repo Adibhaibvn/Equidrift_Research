@@ -1,0 +1,32 @@
+{
+  "version": "professor-review-integration-v1.0",
+  "prior_verified": {
+    "1": 56,
+    "2": 49,
+    "3": 29,
+    "4": 2760,
+    "5": 666
+  },
+  "files": {
+    "docs/phase6_writing_specification.md": "6df81893f11ebc455d549ee677d1c3de78d1181161f26997fd74ce9a22100916",
+    "docs/professor_review_reconciliation.md": "867a1ff0eaf5c4ce0db8cdc723316df96b44d25b5e51bd27443e5dac3a626829",
+    "outputs/professor_review_2026-11-05/DDI_DIR_uncertainty.csv": "53a30d070bf8bfbee0c26a0a5dd6408b455bdee3f78a9308164257d0b32d5efb",
+    "outputs/professor_review_2026-11-05/March_November_rework_contrasts.csv": "3c7f0c66d17a91ae64927d086c35467be9aa1fc1484754253db5a87f7e4f94d6",
+    "outputs/professor_review_2026-11-05/additional_findings.md": "45f825abbcba0b054076a80e1504258b1937870b2c192acca60d41281f86244d",
+    "outputs/professor_review_2026-11-05/audit_summary.json": "196debaa833d631c2c1f963a1dcfe2438913e27c1a8655fecfd95ce7be3aeaaa",
+    "outputs/professor_review_2026-11-05/legal_verification.json": "ba662a242c4344fe5160f432f8475c80099f7aca401f246ddd1244ae4a072a5a",
+    "outputs/professor_review_2026-11-05/metric_counterexamples.csv": "0601d2e10ce881e2c2cefe91d208d3962ab2c248e5223d481a9ca9001b33fe7d",
+    "outputs/professor_review_2026-11-05/monitoring_sample_coverage.csv": "0d5f0266b57c0f7d7bf2d6f536ff46b299b56e650d42571dc51722f38bb66bab",
+    "outputs/professor_review_2026-11-05/monthly_rework_within_horizon.csv": "1dd605fcc6e79531081d6fecabe35e6d1869c885c78965783f22e7d4f6d68d9f",
+    "outputs/professor_review_2026-11-05/outcome_event_overlap.csv": "659da37adbf2bf638e59dfb3d9a089d47863ea00a618b88524a6c6388bc74ad6",
+    "outputs/professor_review_2026-11-05/review_matrix.csv": "db32a024923c6688db0fbb1ee79b17980b11a57bb48bf41e97aa95c3ea580df5",
+    "outputs/professor_review_2026-11-05/review_matrix.json": "b5fd2ef443b0ee4522f54a8a8cbbb5a148fc36f108414c658d45c77838e3508e",
+    "outputs/professor_review_2026-11-05/source_extracted.txt": "6075adc9e170366fa8107f9602f66d6f11d570412871cd0857aa8feef17412cc",
+    "outputs/professor_review_2026-11-05/source_paragraphs.json": "b07c3bd4767e631942a7cafdb67f29bc6e403d3520f7fb0a241fbd9acda5cd1b",
+    "outputs/professor_review_2026-11-05/source_review.docx": "a3329839f12b71aaa6645566aca3e28a3c71c078505a31143047d43cc2a14dbc",
+    "outputs/professor_review_2026-11-05/verification.json": "66aa14e4354796afa0b729c4e126260261b17f85ab80d0f6db1b8f642cfe5766",
+    "scripts/professor_review_audit.py": "a28fa31532a0166b877ed904b042147ccc48056e21e75810fadbe1f2bd71ad70",
+    "scripts/professor_review_matrix.py": "d2beb27a065f34f93faeed93baea2a98d9ea4c119f1a423e8fe541b51c90eb94",
+    "scripts/verify_professor_review.py": "119fb85cb486ee172f58b4209cca16685d87cd5edf378a0cb3d9d2e1c9b8cf29"
+  }
+}
